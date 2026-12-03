@@ -1,6 +1,6 @@
 # Week 2 – Data Analysis with SQL and Python
 
-A beginner-level data analysis project completed using a sample sales dataset containing **200 records** and **10 columns**.
+This folder contains my SQL and Python data analysis assessment.
 
 ## Project objective
 
