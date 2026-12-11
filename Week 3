@@ -1,0 +1,28 @@
+Week 3 – Python & Data Wrangling
+
+Objective
+To perform data cleaning, manipulation, and visualization using Python.
+
+Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+Tasks Completed
+1. Dataset exploration
+2. Handling missing values
+3. Removing duplicate records
+4. Date format conversion
+5. Data filtering
+6. Creating new columns
+7. Data visualization
+8. Exporting cleaned data
+
+Dataset
+Workout and exercise activity dataset.
+
+Output
+A cleaned CSV dataset and visualizations.
